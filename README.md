@@ -1,2 +1,14 @@
 # CS-250-SNHU
 CS-250 Portfolio
+
+## How do I interpret user needs and implement them into a program? How does creating user stories help with this?
+
+A user usually knows what they want a program to do, but that does not always translate directly into something a developer can build. User stories helped me bridge that gap by taking a request and looking at it from the user’s point of view first. From there, I could break it down into smaller features and figure out what actually needed to happen for the request to be considered complete. I saw this firsthand with the SNHU Travel project because some of the stories sounded simple until I had to turn them into test cases or code. That was usually when the missing details became obvious. I think that is what made user stories useful to me. They gave the team a starting point without pretending we already knew every detail, and they left room to ask questions and improve the feature as we learned more.
+
+## How do I approach developing programs? What Agile processes do I hope to incorporate into my future development work?
+
+I have gotten more comfortable with the idea that I do not need to figure out an entire program before I start building it. I would rather get one part working, test it, learn from it, and keep building from there. The wellness-travel change in the SNHU Travel project really drove that home because we already had a working slideshow when the requirements suddenly changed. Instead of starting over, I could keep the parts that still worked and change what the new requirements actually affected. Going forward, I would want to keep that same approach along with backlog refinement, short development cycles, regular testing, and retrospectives. I especially like the idea of stopping every so often to look at what is and is not working instead of waiting until the end of a project to discover that something should have been handled differently.
+
+## What does it mean to be a good team member in software development?
+
+Being a good team member is less about having every answer and more about making sure the team can keep moving together. That means asking a question when something is unclear instead of quietly guessing, sharing what I know instead of letting knowledge stay with one person, and being willing to hear that something I built needs to change. Working through the different Scrum roles made me realize how much each person depends on information from everyone else. A developer needs clear requirements, a tester needs to know what success is supposed to look like, the Product Owner needs feedback from both, and the Scrum Master needs people to actually communicate when something is getting in the way. I would rather be the person who brings up a problem early and helps work through it than the person who stays quiet until that problem becomes everyone else’s problem too.
